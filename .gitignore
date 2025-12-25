@@ -1,0 +1,45 @@
+# ==========================
+# IntelliJ IDEA
+# ==========================
+.idea/
+*.iml
+*.iws
+out/
+
+# ==========================
+# Maven / Gradle
+# ==========================
+target/
+build/
+*.log
+*.class
+*.jar
+*.war
+
+# ==========================
+# Test Reports / Coverage
+# ==========================
+/test-output/
+/surefire-reports/
+/cucumber-reports/
+/jacoco-report/
+
+# ==========================
+# Environment / OS
+# ==========================
+*.env
+*.DS_Store
+Thumbs.db
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+
+# ==========================
+# Miscellaneous
+# ==========================
+*.tmp
+*.bak
+*.swp
